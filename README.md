@@ -148,33 +148,6 @@ print(developer.say_hello())
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
-
-### 🎵 TuneWave — Music Streaming Platform
-
-**Tech Stack:** MongoDB • Express.js • React • Node.js
-
-A full-stack music streaming platform built using the MERN stack.
-
-**Features:**
-- 🎶 Music streaming and playback
-- 📂 Playlist management
-- 🔐 User authentication and authorization
-- 📱 Responsive user interface
-
----
-
-### 📱 Turn-In — Social Networking Application
-
-**Tech Stack:** Flutter • Django • REST APIs
-
-A cross-platform social networking application connecting users through an interactive experience.
-
-**Features:**
-- 📱 Cross-platform mobile application
-- 🔐 Secure user authentication
-- 🔄 Real-time updates
-- 🌐 RESTful backend integration
-
 <br/>
 
 <!-- ==================== LEADERSHIP ==================== -->
